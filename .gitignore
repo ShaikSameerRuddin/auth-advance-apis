@@ -1,0 +1,49 @@
+# --------------------------------------------------
+# Node.js / TypeScript Backend Gitignore
+# --------------------------------------------------
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build output
+dist/
+build/
+out/
+tsdist/
+
+# TypeScript cache & metadata
+*.tsbuildinfo
+*.tscache
+tsconfig.tsbuildinfo
+
+# Node Modules
+node_modules/
+jspm_packages/
+
+# Coverage
+coverage/
+*.lcov
+
+# PM2 Logs / PIDs
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# MongoDB local data
+/data/db
+/mongodb-data
+mongod.lock
+
+# Redi
