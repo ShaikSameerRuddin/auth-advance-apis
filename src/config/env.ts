@@ -1,6 +1,6 @@
 import dotenv from "dotenv";
 dotenv.config();
 
-export const DB_Url = process.env.DBUrl || "";
+export const DB_URL = process.env.DBUrl || "";
 
-export const DB_Name = process.env.BD_NAME || "";
+export const DB_NAME = process.env.BD_NAME || "";

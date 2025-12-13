@@ -1,5 +1,5 @@
 import { connectDB } from "./database";
-import { DB_Name, DB_Url } from "./env";
+import { DB_NAME, DB_URL } from "./env";
 
 
-export { DB_Url, DB_Name, connectDB };
+export { DB_URL, DB_NAME, connectDB };

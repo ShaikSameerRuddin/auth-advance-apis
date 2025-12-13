@@ -1,12 +1,12 @@
 import mongoose from "mongoose";
-import { DB_Name, DB_Url } from "./env";
+import { DB_NAME, DB_URL } from "./env";
 
 let isConnected = false;
 
 
 export const connectDB = async (): Promise<void> => {
-  console.log("Mongo URL =>", DB_Url);
-  console.log("DB Name =>", DB_Name);
+  console.log("Mongo URL =>", DB_URL);
+  console.log("DB Name =>", DB_NAME);
   if (isConnected) {
     console.log("Using existing MongoDB connection");
     return;
@@ -15,8 +15,8 @@ export const connectDB = async (): Promise<void> => {
   try {
     console.log("Connecting to MongoDB...");
 
-    const conn = await mongoose.connect(`${DB_Url}`, {
-      dbName: `${DB_Name}`,
+    const conn = await mongoose.connect(`${DB_URL}`, {
+      dbName: `${DB_NAME}`,
     });
 
     isConnected = mongoose.connection.readyState === 1;
